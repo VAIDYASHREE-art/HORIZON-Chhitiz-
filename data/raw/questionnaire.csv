@@ -1,0 +1,56 @@
+participant_id,age,sex,gad7_q1,gad7_q2,gad7_q3,gad7_q4,gad7_q5,gad7_q6,gad7_q7,phq9_q1,phq9_q2,phq9_q3,education,employment_status,marital_status,sleep_hours,exercise_frequency,stress_level
+P001,34,Female,2,2,1,2,1,2,1,2,2,1,Bachelor,Employed,Married,6.5,3,Moderate
+P002,45,Male,1,1,0,1,0,1,0,1,1,0,Master,Employed,Married,7.0,4,Low
+P003,28,Female,3,3,3,2,3,2,3,3,3,2,Bachelor,Employed,Single,5.5,2,High
+P004,52,Male,0,0,1,0,0,0,1,0,1,0,PhD,Employed,Married,7.5,5,Low
+P005,31,Female,2,1,2,1,2,1,1,2,1,2,Bachelor,Employed,Single,6.0,3,Moderate
+P006,39,Male,1,2,1,1,1,2,1,1,2,1,Master,Employed,Married,7.0,4,Moderate
+P007,26,Female,3,3,2,3,2,3,2,3,2,3,Bachelor,Unemployed,Single,5.0,1,High
+P008,48,Male,0,1,0,0,1,0,0,0,0,1,High School,Employed,Married,8.0,3,Low
+P009,35,Female,2,2,2,2,1,2,2,2,2,1,Master,Employed,Divorced,6.5,3,Moderate
+P010,41,Male,1,1,1,0,1,1,0,1,1,1,Bachelor,Employed,Married,7.5,4,Low
+P011,29,Female,3,2,3,3,2,2,3,2,3,2,Bachelor,Student,Single,5.5,2,High
+P012,55,Male,0,0,0,1,0,0,0,0,0,0,Master,Employed,Married,8.0,5,Low
+P013,33,Female,2,1,1,2,1,1,2,1,2,1,Bachelor,Employed,Single,6.0,3,Moderate
+P014,44,Male,1,1,2,1,1,1,1,1,1,2,PhD,Employed,Married,7.0,4,Moderate
+P015,27,Female,3,3,3,3,3,2,3,3,3,3,Bachelor,Employed,Single,4.5,1,High
+P016,50,Male,0,0,1,0,0,1,0,1,0,0,High School,Employed,Married,7.5,3,Low
+P017,36,Female,2,2,1,2,2,1,2,2,1,2,Master,Employed,Married,6.5,4,Moderate
+P018,42,Male,1,0,1,1,0,1,1,0,1,1,Bachelor,Self-employed,Married,7.0,5,Low
+P019,30,Female,2,3,2,2,3,2,2,3,2,2,Bachelor,Employed,Single,5.5,2,High
+P020,46,Male,0,1,0,0,0,0,1,0,1,0,Master,Employed,Married,8.0,4,Low
+P021,32,Female,2,2,2,1,2,2,1,2,2,1,Bachelor,Employed,Married,6.0,3,Moderate
+P022,38,Male,1,1,1,1,1,0,1,1,1,1,Bachelor,Employed,Single,7.0,4,Moderate
+P023,25,Female,3,2,3,2,3,3,2,2,3,2,Bachelor,Student,Single,5.0,2,High
+P024,53,Male,0,0,0,0,1,0,0,0,0,1,High School,Employed,Married,7.5,3,Low
+P025,37,Female,2,1,2,2,1,2,2,1,2,2,Master,Employed,Divorced,6.5,3,Moderate
+P026,43,Male,1,1,0,1,1,1,0,1,0,1,Bachelor,Employed,Married,7.0,5,Low
+P027,28,Female,3,3,2,3,3,2,3,3,2,3,Bachelor,Employed,Single,5.5,1,High
+P028,49,Male,0,0,1,0,0,0,0,1,0,0,Master,Employed,Married,8.0,4,Low
+P029,34,Female,2,2,1,2,2,1,1,2,1,2,Bachelor,Employed,Single,6.0,3,Moderate
+P030,40,Male,1,1,1,1,0,1,1,1,1,0,PhD,Employed,Married,7.5,5,Low
+P031,26,Female,3,2,3,3,2,3,2,2,3,2,Bachelor,Unemployed,Single,5.0,2,High
+P032,51,Male,0,1,0,0,0,0,1,0,0,0,High School,Employed,Married,7.5,3,Low
+P033,35,Female,2,2,2,1,2,2,2,2,2,1,Master,Employed,Married,6.5,4,Moderate
+P034,47,Male,1,0,1,1,1,0,1,0,1,1,Bachelor,Employed,Married,7.0,4,Moderate
+P035,29,Female,2,3,2,2,2,3,2,3,2,2,Bachelor,Employed,Single,5.5,2,High
+P036,54,Male,0,0,0,1,0,0,0,0,1,0,Master,Employed,Married,8.0,5,Low
+P037,31,Female,2,1,2,2,1,1,2,1,2,1,Bachelor,Employed,Single,6.0,3,Moderate
+P038,45,Male,1,1,1,0,1,1,1,1,1,1,Bachelor,Self-employed,Divorced,7.0,3,Moderate
+P039,27,Female,3,3,3,2,3,2,3,3,3,2,Bachelor,Student,Single,4.5,1,High
+P040,52,Male,0,0,1,0,0,1,0,1,0,0,PhD,Employed,Married,7.5,4,Low
+P041,33,Female,2,2,1,2,2,1,2,2,1,2,Master,Employed,Married,6.5,4,Moderate
+P042,41,Male,1,1,0,1,0,1,0,0,1,0,Bachelor,Employed,Married,7.0,5,Low
+P043,30,Female,2,2,3,2,2,2,3,2,3,2,Bachelor,Employed,Single,5.5,2,High
+P044,48,Male,0,1,0,0,1,0,1,1,0,1,High School,Employed,Married,8.0,4,Low
+P045,36,Female,2,1,2,1,2,2,1,1,2,1,Bachelor,Employed,Single,6.0,3,Moderate
+P046,44,Male,1,1,1,1,1,1,1,1,1,1,Master,Employed,Married,7.5,4,Moderate
+P047,28,Female,3,2,3,3,2,3,2,2,3,2,Bachelor,Employed,Single,5.0,2,High
+P048,50,Male,0,0,0,0,0,0,0,0,0,0,Bachelor,Employed,Married,8.0,5,Low
+P049,32,Female,2,2,2,2,1,2,2,2,2,1,Master,Employed,Divorced,6.5,3,Moderate
+P050,39,Male,1,0,1,1,1,0,1,1,0,1,Bachelor,Employed,Married,7.0,4,Low
+P051,25,Female,3,3,2,3,3,2,3,3,2,3,Bachelor,Student,Single,5.5,1,High
+P052,46,Male,0,1,0,0,0,1,0,0,1,0,High School,Employed,Married,7.5,3,Low
+P053,34,Female,2,1,2,2,1,1,2,1,2,2,Bachelor,Employed,Single,6.0,3,Moderate
+P054,42,Male,1,1,1,1,1,1,0,1,1,1,PhD,Employed,Married,7.0,5,Moderate
+P055,29,Female,2,3,2,2,3,2,2,3,2,2,Master,Employed,Single,5.5,2,High
